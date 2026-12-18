@@ -8,3 +8,5 @@ spring:
 logging:
   level:
     root: info
+server:
+  address: 127.0.0.1
